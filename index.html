@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Pedagang Alat Kesehatan — Toko</title>
+<style>
+:root{--blue:#0b6efd;--yellow:#ffd43b;--bg:#f4f8ff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#eef6ff);color:#0b2140}
+header{background:linear-gradient(90deg,var(--blue),#2aa6ff);color:white;padding:24px 20px;display:flex;align-items:center;justify-content:space-between}
+header h1{margin:0;font-size:20px;letter-spacing:0.6px}
+.tagline{font-size:13px;opacity:0.95}
+
+
+.container{max-width:1100px;margin:24px auto;padding:0 16px}
+.hero{display:flex;gap:20px;align-items:center}
+.hero-card{flex:1;background:var(--card);border-radius:14px;padding:18px;box-shadow:0 10px 30px rgba(11,110,253,0.08);position:relative;overflow:hidden}
+.wave{position:absolute;right:-40px;top:-40px;width:300px;height:300px;background:radial-gradient(circle at 30% 30%, rgba(255,212,59,0.18), transparent 30%), radial-gradient(circle at 70% 70%, rgba(11,110,253,0.12), transparent 35%);transform:rotate(16deg);}
+.shop-actions{display:flex;gap:12px;align-items:center}
+
+
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:20px}
+.product{background:var(--card);border-radius:12px;padding:12px;box-shadow:0 8px 20px rgba(11,33,64,0.06);border:1px solid rgba(11,110,253,0.04);transform-origin:center;transition:transform .28s ease,box-shadow .28s ease}
+.product:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(11,33,64,0.09)}
+.product img{width:100%;height:170px;object-fit:cover;border-radius:8px}
+.product h3{margin:8px 0 6px;font-size:16px}
+.price{font-weight:700;color:var(--blue)}
+.actions{display:flex;gap:8px;margin-top:10px}
+.btn{padding:8px 12px;border-radius:8px;border:none;cursor:pointer}
+.btn-blue{background:var(--blue);color:white}
+.btn-yellow{background:var(--yellow);color:#073559}
+.btn-ghost{background:transparent;border:1px solid rgba(11,110,253,0.12)}
+
+
+/* Cart */
+aside.cart{position:fixed;right:20px;bottom:20px;width:320px;background:linear-gradient(180deg,#fff,#fbfdff);border-radius:12px;padding:12px;box-shadow:0 18px 40px rgba(11,33,64,0.12);z-index:60}
+aside.cart h4{margin:0 0 8px}
+.cart-list{max-height:220px;overflow:auto;margin:8px 0;padding:6px}
+.cart-item{display:flex;justify-content:space-between;padding:8px;border-radius:8px}
+.cart-total{display:flex;justify-content:space-between;align-items:center;padding-top:8px}
+
+
+/* Modal */
+.modal-backdrop{position:fixed;inset:0;background:rgba(2,6,23,0.45);display:none;align-items:center;justify-content:center;z-index:90}
+.modal{background:white;padding:18px;border-radius:12px;max-width:420px;width:92%;box-shadow:0 30px 80px rgba(2,6,23,0.35)}
+
+
+/* reviews */
+.reviews{margin-top:28px;background:linear-gradient(90deg,rgba(11,110,253,0.03),rgba(255,212,59,0.03));padding:14px;border-radius:12px}
+.review-item{padding:8px;border-radius:8px}
+
+
+/* footer */
+footer{margin-top:40px;padding:20px;text-align:center;color:#08304a}
+
+
+/* small anims */
+@keyframes floaty{0%{transform:translateY(0)}50%{transform:translateY(-6px)}100%{transform:translateY(0)}}
+.logo-bounce{display:inline-block;animation:floaty 3s ease-in-out infinite}
+
+
+/* responsive */
+@media (max-width:800px){aside.cart{right:10px;left:10px;width:auto}}
+</style>
+</head>
+<body>
